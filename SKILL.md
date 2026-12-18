@@ -90,6 +90,12 @@ Adapt the strategy to the question.
 
 Match sentence rhythm, vocabulary, humor, and level of formality to the applicant's natural prose. Cut empty praise, inflated claims, forced hooks, and conclusions that repeat the opening without adding meaning. For a new version, change the underlying approach when requested. For comparisons, identify what each version gains or loses and recommend one with reasons.
 
+## Course-specific coaching examples
+
+For subject-specific feedback, use [the course index](https://github.com/ashxxx1/college-essay-coach/blob/main/dataset/README.md) or dataset/courses.csv and dataset/practice.csv. Match region, question type and subject before institution. Check basis and evidence before describing any example. A theme is not an enrolled major. A university choice or teaching example does not imply admission. If there is no exact match, name the nearest field and the limitation. Treat practice excerpts as fictional. Borrow a diagnostic question only, never a student's details or phrasing. Do not treat a sample as a current application requirement.
+
+For a UK UCAS personal statement, check the current cycle on [UCAS](https://www.ucas.com/applying/applying-to-university/writing-your-personal-statement/the-new-personal-statement-for-2026-entry). From 2026 entry, cover motivation for the subject, preparation through education and preparation beyond education. Count each answer separately (minimum 350 characters) and all three together (maximum 4,000 including spaces). Check that the answers complement each other and cover the applicant's related choices. Older single essays can illustrate reflection but cannot establish current formatting. Follow the relevant authorship rules.
+
 ## Use the 100-essay reference set
 
 Where allowed, for a substantive review, identify the central writing problem first. Select a relevant technique from the cases below or the editing_lens column of references/observations.csv. Test it against one actual passage. Give one specific edit or question if permitted. Skip this comparison for a simple proofread. Use the applicant's material alone to draft. Never borrow a story, distinctive structure or phrase from another student.

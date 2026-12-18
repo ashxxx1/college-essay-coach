@@ -1,0 +1,61 @@
+id,region,university,subject,basis,evidence,locator,url,observation,prior_id,split
+C01,US,Harvard,Philosophy and Computer Science,profile,collection,excerpt 1,https://us.macmillan.com/books/9781250127563/50successfulharvardapplicationessays5thedition/,Musical objects connect otherwise separate memories.,,train
+C02,US,Harvard,Visual and Environmental Studies,profile,collection,excerpt 2,https://us.macmillan.com/books/9781250127563/50successfulharvardapplicationessays5thedition/,A painting gives access to a process of seeing.,,train
+C03,US,Harvard,Economics,profile,collection,excerpt 1,https://us.macmillan.com/books/9781250889720/50successfulharvardapplicationessays6thedition/,An editorial dilemma tests professional priorities.,,train
+C04,US,Harvard,History of Science,profile,collection,excerpt 2,https://us.macmillan.com/books/9781250889720/50successfulharvardapplicationessays6thedition/,Chamber performance exposes dependence on collaborators.,,train
+C05,US,Yale,Migration policy,theme,sample,1,https://blog.collegevine.com/yale-university-essay-examples,Family history meets local involvement.,,eval
+C06,US,Yale,Philosophy of mind and AI,interest,sample,2,https://blog.collegevine.com/yale-university-essay-examples,A question about thought crosses disciplines.,,eval
+C07,US,Yale,Education policy,interest,sample,3,https://blog.collegevine.com/yale-university-essay-examples,Local work raises a question about institutional scale.,,eval
+C08,US,Yale,Biomechanics,interest,sample,4,https://blog.collegevine.com/yale-university-essay-examples,A familiar movement becomes a measurement problem.,,eval
+C09,US,Yale,Biomedical engineering,interest,sample,5,https://blog.collegevine.com/yale-university-essay-examples,A childhood interest becomes an exercise in design.,,eval
+C10,US,Princeton,Aerospace engineering,interest,sample,1,https://blog.collegevine.com/princeton-university-essay-examples,Two neighboring fields compete for attention.,,train
+C11,US,Princeton,Genetics and bioethics,interest,sample,2,https://blog.collegevine.com/princeton-university-essay-examples,An ethical concern accompanies scientific interest.,,train
+C12,US,Columbia,Mechanical engineering,interest,sample,1,https://blog.collegevine.com/columbia-essay-examples,A broad aspiration meets a named program.,,train
+C13,US,Columbia,Cancer epidemiology,interest,sample,4,https://blog.collegevine.com/columbia-essay-examples,A personal connection motivates a research question.,,train
+C14,US,Columbia,Psychology,interest,sample,6,https://blog.collegevine.com/columbia-essay-examples,A media encounter prompts independent inquiry.,,train
+C15,US,Columbia,Slavic languages and cultures,interest,sample,7,https://blog.collegevine.com/columbia-essay-examples,Family traditions lead toward historical investigation.,,train
+C16,US,Brown,Neuroscience and ethics,interest,sample,4,https://blog.collegevine.com/ivy-league-essay-examples,Ethical reasoning connects different course interests.,,train
+C17,US,Brown,Linguistics,interest,reported,ETW 9,https://essaysthatworked.com/essay-library/9,Language study extends into applied practice.,84,train
+C18,US,Cornell,Orthopedic biomechanics,interest,sample,2,https://blog.collegevine.com/ivy-league-essay-examples,A family need sets engineering constraints.,,train
+C19,US,Cornell,Engineering and cardiovascular health,interest,reported,ETW 76,https://essaysthatworked.com/essay-library/76,A mathematical problem frames a health challenge.,91,train
+C20,US,Cornell,Game design,interest,reported,ETW 201,https://essaysthatworked.com/essay-library/201-since-seventh-grade-ive-been-obsessed,Playing develops into studying design decisions.,98,train
+C21,US,Dartmouth,Immunology and protein engineering,theme,reported,ETW 39,https://essaysthatworked.com/essay-library/39-i-see-myself-nestled-under-the-wooden,An imagined campus scene includes a specific academic exchange.,87,train
+C22,US,Dartmouth,Biomedical engineering,interest,reported,ETW 186,https://essaysthatworked.com/essay-library/186,A career idea appears among personal interests.,,train
+C23,US,Penn,Criminology and neuroscience,interest,sample,1,https://blog.collegevine.com/upenn-essay-examples,Literature helps frame questions about behavior.,,train
+C24,US,Penn,Political journalism,interest,sample,2,https://blog.collegevine.com/upenn-essay-examples,A writing ambition is tied to institutional offerings.,,train
+C25,US,Penn,Nursing,interest,sample,3,https://blog.collegevine.com/upenn-essay-examples,Simulation links academic training to care.,,train
+C26,US,Penn,Networked information systems,interest,sample,6,https://blog.collegevine.com/upenn-essay-examples,A visualization leads to a platform policy question.,,train
+C27,US,MIT,Electronics,theme,sample,3,https://blog.collegevine.com/mit-essay-examples,Practical repair motivates further technical learning.,,train
+C28,US,Stanford,Literature,theme,sample,4,https://blog.collegevine.com/stanford-essay-example/,Rereading shows change over time.,,train
+C29,US,Johns Hopkins,Human rights and cultural studies,interest,official,transfer,https://apply.jhu.edu/hopkins-insider/research-as-an-echo-to-storytelling/,Family accounts prompt interdisciplinary study.,,train
+C30,US,Johns Hopkins,Mathematics,interest,official,transfer,https://apply.jhu.edu/hopkins-insider/how-hopkins-will-help-me-become-a-better-mathematician/,Prior coursework establishes the next academic need.,,train
+C31,US,Johns Hopkins,Chemistry research,interest,official,transfer,https://apply.jhu.edu/hopkins-insider/pursuing-my-passion-in-research/,Teaching builds on earlier scientific curiosity.,,train
+C32,UK,Oxford,Economics and Management,statement,offer,statement,https://www.studential.com/personal-statement-examples/economics-and-managementeconomics-personal-statement,Opportunity cost gives a concrete policy comparison.,,train
+C33,UK,Oxford,Philosophy Politics and Economics,statement,offer,statement,https://www.studential.com/personal-statement-examples/politics-philosophy-economics-ppe-personal-statement-1,One political question draws on multiple methods.,,train
+C34,UK,Oxford,Law,statement,choice,statement,https://www.studential.com/personal-statement-examples/law-personal-statement-example-78,Employment law makes abstract principles specific.,,train
+C35,UK,Oxford,Medicine,statement,choice,statement,https://www.studential.com/personal-statement-examples/medicine-personal-statement-example-70,Scientific curiosity sits alongside professional motivation.,,train
+C36,UK,Oxford,History,statement,choice,statement,https://www.studential.com/personal-statement-examples/history-personal-statement-example-oxford-university,Commemoration prompts historical reading.,,train
+C37,UK,Oxford,Ancient and Modern History,statement,choice,statement,https://www.studential.com/personal-statement-examples/history-ancient-and-modern-personal-statement-example-1,Literary and material evidence invite comparison.,,train
+C38,UK,Oxford,Mathematics,statement,offer,statement,https://www.thestudentroom.co.uk/university/personal-statements/mathematics/mathematics-13,Aesthetic interest leads toward mathematical reasoning.,,train
+C39,UK,Oxford,Engineering,statement,choice,statement,https://www.studential.com/personal-statement-examples/engineering-personal-statement-example-19,Physics and mathematics motivate engineering study.,,train
+C40,UK,Oxford,Physics and Philosophy,statement,choice,statement,https://www.studential.com/personal-statement-examples/physics-and-philosophy-personal-statement,A question about explanation connects disciplines.,,train
+C41,UK,Oxford,Chemistry,statement,offer,statement,https://www.studential.com/personal-statement-examples/chemistry-personal-statement-9,Energy requirements complicate an environmental claim.,,train
+C42,UK,Oxford,Computer Science,statement,choice,statement,https://www.studential.com/personal-statement-examples/computer-science-personal-statement-example-49,A workplace experience revises an idea of computing.,,train
+C43,UK,Cambridge,Economics and statistics,statement,choice,statement,https://www.studential.com/personal-statement-examples/economics-statistics-personal-statement-example,Economic uncertainty motivates independent study.,,eval
+C44,UK,Cambridge,Land Economy,statement,choice,statement,https://www.studential.com/personal-statement-examples/land-economy-personal-statement-example-cambridge-university,Different national perspectives shape an academic interest.,,eval
+C45,UK,Cambridge,Natural Sciences,statement,offer,statement,https://www.studential.com/personal-statement-examples/chemistry-natural-sciences-personal-statement-example,An everyday machine prompts practical investigation.,,eval
+C46,UK,Cambridge,Physical Natural Sciences,statement,degree,statement,https://www.studential.com/personal-statement-examples/physics-maths-personal-statement-example-1,A scientific question leads toward mathematical modeling.,,eval
+C47,UK,Cambridge,Engineering,statement,degree,statement,https://www.studential.com/personal-statement-examples/engineering-personal-statement-25,Geometry makes technical curiosity more precise.,,eval
+C48,UK,Cambridge,English literature,statement,choice,statement,https://www.studential.com/personal-statement-examples/english-personal-statement-example-mature-student,An adult learner connects work with writing.,,eval
+C49,UK,LSE,Mathematics and Economics,statement,degree,statement,https://www.studential.com/personal-statement-examples/mathematics-and-economics-personal-statement-example-2,Behavioral questions complicate a formal model.,,train
+C50,UK,LSE,Accountancy and management,statement,choice,statement,https://www.studential.com/personal-statement-examples/accountancy-and-management-personal-statement,An economic downturn frames interest in reporting.,,train
+C51,UK,UCL,Computer Science,statement,offer,statement,https://www.thestudentroom.co.uk/university/personal-statements/computer-science/computer-science-48,Information security provides a concrete computing question.,,train
+C52,UK,Imperial College London,Mechanical Engineering,statement,degree,statement,https://www.studential.com/personal-statement-examples/mechanical-engineering-personal-statement-example-2,A physical problem is translated into mathematics.,,train
+C53,UK,UCL,Architecture,statement,choice,statement,https://www.studential.com/personal-statement-examples/architecture-personal-statement-example-4,Visual practice motivates attention to built space.,,train
+C54,UK,Warwick,Business and Management,statement,choice,statement,https://www.studential.com/personal-statement-examples/business-and-management-personal-statement-35,Practical decisions motivate studying organizations.,,train
+C55,UK,Warwick,Mathematics,statement,offer,statement,https://www.studential.com/personal-statement-examples/mathematics-personal-statement-9,Independent geometry reading develops a proof interest.,,train
+C56,UK,Bath,Mechanical Engineering,statement,degree,statement,https://www.studential.com/personal-statement-examples/mechanical-engineering-personal-statement-example-5,An early design project leads into motorsport.,,eval
+C57,UK,UCL,Natural Sciences,statement,applicant,statement,https://www.studential.com/personal-statement-examples/natural-sciences-personal-statement,School subjects connect across disciplinary boundaries.,,train
+C58,UK,York,Computer Science,statement,degree,statement,https://www.studential.com/personal-statement-examples/computer-science-personal-statement-example-1-0,A personal account of engagement with computing.,,train
+C59,UK,Bristol,Computer Science,statement,degree,statement,https://www.studential.com/personal-statement-examples/computer-science-personal-statement-40,Technical interests are framed as preparation for further study.,,train
+C60,UK,King's College London,Economics,statement,offer,statement,https://www.studential.com/personal-statement-examples/economics-history-personal-statement,A single economics statement accompanied different outcomes.,,train

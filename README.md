@@ -4,6 +4,12 @@ Review an admissions essay, identify what a reader will remember, and decide wha
 
 **[Open the standalone skill](https://raw.githubusercontent.com/ashxxx1/college-essay-coach/main/SKILL.md)** · **[Download the full project](https://github.com/ashxxx1/college-essay-coach/archive/refs/heads/main.zip)** · [Committee case studies](references/reader-guide.md)
 
+## Find examples by university and subject
+
+[Browse 60 cases at 21 universities](dataset/README.md) · [Source index](dataset/courses.csv) · [48 training pairs](dataset/train.jsonl) · [12 evaluation pairs](dataset/eval.jsonl)
+
+The source index links to published essays and distinguishes reported offers from applications and illustrative examples. The model-ready files use original fictional excerpts with critiques. For a subject-specific review, attach the course index and practice table alongside SKILL.md. Four cases overlap with the earlier Ivy index.
+
 ## What a review looks like
 
 > **Sample draft** — “We opened the library on Saturdays. I changed the sign-up sheet so volunteers could choose shorter shifts. Our attendance doubled.”
@@ -45,7 +51,7 @@ Only rewrite if I request it and the rules permit it. Check the final length.
 
 ### Using a skill-aware assistant
 
-If your assistant supports local skills, put the unzipped folder in its documented skills directory and name the folder `college-essay-coach`. Keep `SKILL.md`, `agents/`, `references/` and `scripts/` together. Select **College Essay Coach** in the assistant’s skill picker if available. In assistants that support dollar-sign shortcuts, start your request with `$college-essay-coach`. If the skill is unavailable, use the attachment method above.
+If your assistant supports local skills, put the unzipped folder in its documented skills directory and name the folder `college-essay-coach`. Keep `SKILL.md`, `dataset/`, `agents/`, `references/` and `scripts/` together. Select **College Essay Coach** in the assistant’s skill picker if available. In assistants that support dollar-sign shortcuts, start your request with `$college-essay-coach`. If the skill is unavailable, use the attachment method above.
 
 ### More prompts to try
 
