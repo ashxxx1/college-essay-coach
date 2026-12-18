@@ -2,9 +2,23 @@
 
 Review an admissions essay, identify what a reader will remember, and decide what to change first. The coach can brainstorm, compare versions, cut to length and draft where the applicable rules allow it.
 
+**[Open the standalone skill](https://raw.githubusercontent.com/ashxxx1/college-essay-coach/main/SKILL.md)** · **[Download the full project](https://github.com/ashxxx1/college-essay-coach/archive/refs/heads/main.zip)** · [Committee case studies](references/reader-guide.md)
+
+## What a review looks like
+
+> **Sample draft** — “We opened the library on Saturdays. I changed the sign-up sheet so volunteers could choose shorter shifts. Our attendance doubled.”
+
+**Reader note.** The writer redesigned a volunteer schedule. The passage leaves open whose attendance doubled and why.
+
+**Keep** the sentence about shorter shifts. It identifies the applicant’s contribution.
+
+**Clarify** whether the figure describes volunteers or visitors, the period measured and whether the change can be linked to the new schedule. If the relationship is uncertain, report the two observations separately.
+
+This example is fictional. See [review scenarios](references/review-tests.md) for ways to check the coach.
+
 ## Start here
 
-Download [SKILL.md](SKILL.md) and attach it with your prompt, limit and draft in a private chat. For a skill-aware assistant, copy the whole `college-essay-coach` folder into its skills directory. Keep the references and scripts folders beside SKILL.md for local comparisons.
+Anyone can read or download the files without a GitHub account. Save [SKILL.md](SKILL.md) and attach it with your prompt, limit and draft in a private chat. Ask the assistant to follow the attached instructions. The full folder is optional for text-only reviews. For a skill-aware assistant, copy the whole `college-essay-coach` folder into its skills directory. Keep the references and scripts folders beside SKILL.md for local comparisons.
 
 > Read my 150-word supplement alongside my personal statement. Where do they repeat each other? Tell me what to keep, what to cut and what question I still need to answer. Do not rewrite it.
 
@@ -16,7 +30,8 @@ The five criteria are prompt fit, evidence, insight, voice and structure. A scor
 
 ## What's behind the feedback
 
-- [Reading guide](references/readings.md) connects 18 sources to practical revision decisions. It separates admissions deans, officer discussions, official guidance and independent commentary.
+- [Foundational readings](references/readings.md) and the [admissions guide](references/reader-guide.md) link 61 distinct sources. The newer guide includes 32 readings and 11 Johns Hopkins student essays with published committee comments. These cases are separate from the Ivy-linked sample.
+- The review connects claims to evidence, considers context, flags unsupported inferences and checks whether each part of the prompt has been addressed. The coach adapts to current authorship rules. Where a college restricts AI use, follow those limits even if a sample prompt asks for more.
 - [Essay index](references/observations.csv) contains 100 source-linked records, one original editing suggestion per record and 1,300 numeric measurements. It includes personal statements and supplements. There are no full essays in this repository.
 - [Measurement code](scripts/measure.py) runs offline with standard Python 3.9+. It does not send a draft anywhere. The assistant you choose may have its own data policies.
 

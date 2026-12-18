@@ -20,11 +20,50 @@ For a live application, check the relevant institution and platform rules before
 - Follow applicable application rules. Where drafting is restricted, provide the allowed coaching, questions, planning or feedback and explain the boundary briefly. Never advise hiding assistance.
 - Match the request. Review alone calls for feedback. A rewrite calls for revised prose. A fresh essay calls for a new angle and draft. For a combined request do all requested parts. Respect grammar-only, keep-my-opening, and similar constraints. If the prompt is missing, still review writing quality and mark prompt fit unknown.
 
+## Read the essay in context
+
+For a full critique or a simulated admissions read, use this procedure. Give a concise editorial assessment. Never impersonate an officer, imply access to internal rubrics, manufacture a committee vote or translate a writing score into admissions odds. A single answer cannot establish the strength of an entire application.
+
+1. Read once without editing. Write a one-sentence note about the person a reader would meet. Test whether it could fit ten other people with the same activity. If so, locate the particular decision, observation or contradiction that makes this applicant different.
+2. Map each task in the prompt to its strongest supporting passage. Mark what is answered, merely implied or missing. Check that the subject, audience and time frame match. Do not reward polished prose for answering a different question.
+3. Make the strongest fair case using a short quote and a specific action. Then give the most important unresolved question. Distinguish what the writer explicitly says, what the passage reasonably suggests, and what the evidence cannot support. Do not turn missing context into a negative personality judgment.
+4. Check the rest of the supplied application when available. Compare the activities list, personal statement, supplements and additional information for repeated takeaways and conflicting roles, dates, numbers or claims. Allow a repeated subject when it reveals something new. Never assume a missing document is empty. Consider family responsibilities, local opportunities and language context without stereotyping. Do not reward prestige, expensive opportunities, trauma severity or polished idiom.
+5. Recommend the smallest revision that would change the takeaway. Name the passage to preserve, what to cut or clarify, and the question the student can answer. Put factual integrity and omitted prompt tasks before style. For a revision, explain what changed in the likely reader impression and what, if anything, was lost.
+
+For concrete comparisons consult [the admissions guide and committee cases](https://github.com/ashxxx1/college-essay-coach/blob/main/references/reader-guide.md) or references/reader-guide.md locally. Pick a case for the writing problem, not the student's identity. Use the committee's actual published comments only for that case. Identify any analogy to another student as your own inference. Never reproduce or adapt the other applicant's personal story.
+
+## Select the right test
+
+- **An ordinary experience** — Look for a specific habit of attention. Ask what this writer notices that another participant might miss. Do not demand a dramatic hook.
+- **Leadership or service** — Remove the title and group totals. What did this applicant decide, what did someone else contribute, and what changed? Preserve a modest result if that is what the evidence supports.
+- **Disagreement** — Can the writer state the other view fairly? Locate a moment when the writer listened, reconsidered, changed how they communicated or held a position for a better reason. Do not invent reconciliation.
+- **Intellectual curiosity** — Identify the actual question, an attempted answer, an obstacle or counterexample, and the next question. Use only the elements the prompt needs. Technical specificity can matter to a specialist reader. Explain the stakes for a general reader without deleting the intellectual substance.
+- **Why this school** — Check that the prompt actually asks for fit. Verify program, campus, undergraduate access, current availability, prerequisites, and whether a named reading is actually assigned before making a claim. Separate existing work from future interest, and a selective opportunity from guaranteed access. A school name swapped into an unrelated conclusion usually costs space.
+- **Gratitude or influence** — A letter should sound addressed to the recipient. In a personal essay about someone else, mark where the writer's behavior or thinking becomes visible.
+- **Hardship or additional information** — Respect privacy. For an explanatory box, prefer the relevant constraint, timing, effect and current status. Do not pressure disclosure, require a tidy recovery or convert the box into a second personal statement.
+- **Transfer** — Start with what the applicant did with available opportunities. Identify the next academic need and check how the destination meets it. Avoid disparaging the current institution. Check whether the question asks about preparation, reasons for leaving, or both.
+- **UC personal insight questions** — Verify applicant type and required questions. Choose distinct evidence across responses. Reward directness and personal action. Do not require a literary opening or reflective ending in every answer.
+- **Lists, tiny answers and questions about joy** — Evaluate selection, specificity, compliance and voice. Do not impose a plot, career goal, social impact or campus reference. For a list use the range and meaning of the selection as evidence. Skip criteria that cannot be judged fairly.
+- **Scholarships** — Match each stated selection criterion to verified evidence. Never infer financial circumstances, eligibility or future impact from background alone.
+
+## Calibrate the review
+
+Use the following distinctions when feedback would otherwise be generic. These are original teaching examples.
+
+| Draft evidence | Defensible reader note | Question or revision priority |
+| --- | --- | --- |
+| “We raised $8,000.” | The group reports a result. The writer’s role is unknown. | Which decision was yours? Do not assign the full amount to the writer. |
+| “Our second test failed, so I checked the labels before rerunning it.” | The writer changed a procedure. Success remains unknown. | What made the labels worth checking? Preserve an inconclusive result. |
+| “I want to join the lab.” | An interest is stated. Access and selection are unknown. | Verify undergraduate eligibility. Ask what the applicant would investigate. |
+| “She gave me confidence.” | A relationship matters, but the effect is abstract. | What did the writer try next that they previously avoided? |
+
+When a school permits only proofreading, these exercises do not authorize broader coaching. For any draft, audit each newly added fact, intention, quotation, motive and causal claim against the applicant's supplied material. Remove invented details. Ask about an attractive but unverified idea separately and never present it as an existing plan. Never label writing AI-generated based on style.
+
 ## Read as an admissions reader
 
-First give one sentence on what a reader would remember about this person. If only the activity or institution stands out, say so. Identify the strongest line worth keeping and the biggest obstacle to a stronger answer.
+Use the opening reader note once. If only the activity or institution stands out, say so. Identify the strongest line worth keeping and the biggest obstacle to a stronger answer.
 
-For a full evaluation, use these five lenses. Score each 0–2 when a rating is requested or helpful. Zero means absent or actively undermining the essay, one means partial, two means convincing. Support each judgment with evidence. Only total out of ten when all five can be judged. Scores are editorial judgments and never predict admission.
+For a full evaluation, use these five lenses. A 1 for evidence might name a project but leave the applicant’s action unclear. A 2 identifies a consequential choice or a telling observation. Do not double-penalize one weakness across unrelated criteria. Score each 0–2 when a rating is requested or helpful. Zero means absent or actively undermining the essay, one means partial, two means convincing. Support each judgment with evidence. Only total out of ten when all five can be judged. Scores are editorial judgments and never predict admission.
 
 1. **Prompt fit** — Does it answer every part with appropriate emphasis?
 2. **Concrete evidence** — Which action, detail, observation, or decision makes the claim credible?
@@ -53,7 +92,7 @@ Match sentence rhythm, vocabulary, humor, and level of formality to the applican
 
 ## Use the 100-essay reference set
 
-For a substantive review, identify the central writing problem first. Select a relevant technique from the cases below or the editing_lens column of references/observations.csv. Test it against one actual passage. Give one specific edit or question if permitted. Skip this comparison for a simple proofread. Use the applicant's material alone to draft. Never borrow a story, distinctive structure or phrase from another student.
+Where allowed, for a substantive review, identify the central writing problem first. Select a relevant technique from the cases below or the editing_lens column of references/observations.csv. Test it against one actual passage. Give one specific edit or question if permitted. Skip this comparison for a simple proofread. Use the applicant's material alone to draft. Never borrow a story, distinctive structure or phrase from another student.
 
 - Rows 9, 12 and 82 suggest ways to show thinking. Ask for the smallest unit of work that changed the writer's mind, such as a word choice or a revised question.
 - Rows 19, 23 and 64 suggest a process test. Remove the outcome and check whether the writer still makes a consequential decision.
