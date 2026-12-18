@@ -16,9 +16,38 @@ Review an admissions essay, identify what a reader will remember, and decide wha
 
 This example is fictional. See [review scenarios](references/review-tests.md) for ways to check the coach.
 
-## Start here
+## How to use the skill
 
-Anyone can read or download the files without a GitHub account. Save [SKILL.md](SKILL.md) and attach it with your prompt, limit and draft in a private chat. Ask the assistant to follow the attached instructions. The full folder is optional for text-only reviews. For a skill-aware assistant, copy the whole `college-essay-coach` folder into its skills directory. Keep the references and scripts folders beside SKILL.md for local comparisons.
+1. [Download the ZIP](https://github.com/ashxxx1/college-essay-coach/archive/refs/heads/main.zip) and unzip it. Open the folder containing `SKILL.md`.
+2. In a private AI chat that accepts files, attach [SKILL.md](SKILL.md). For detailed examples, also attach [reader-guide.md](references/reader-guide.md) and [readings.md](references/readings.md). For numerical comparisons, include [observations.csv](references/observations.csv). If attachments are unavailable, paste the contents of SKILL.md before the prompt.
+3. Copy the prompt below, replace the brackets and include your draft or factual notes. In a new chat, attach the instructions again unless your assistant has saved the skill.
+
+### Copy-paste prompt
+
+```text
+Read the attached SKILL.md and use College Essay Coach for this task.
+If you cannot read the skill, tell me before reviewing my essay.
+
+School and program: [name]
+Application cycle and applicant type: [year, first-year or transfer]
+Exact essay question: [paste the full question]
+Limit: [number of words or characters]
+Task: [review, revise, compare drafts, brainstorm, or draft from notes]
+Draft or verified personal notes: [paste here or attach]
+
+Check the applicable authorship rules before helping. Tell me what a reader
+would remember about me and which parts of the prompt I missed. Support
+your assessment with specific passages. When appropriate, score the five
+criteria out of 10 total and give the three most useful changes in order.
+Preserve my voice. Ask about missing facts instead of inventing them.
+Only rewrite if I request it and the rules permit it. Check the final length.
+```
+
+### Using a skill-aware assistant
+
+If your assistant supports local skills, put the unzipped folder in its documented skills directory and name the folder `college-essay-coach`. Keep `SKILL.md`, `agents/`, `references/` and `scripts/` together. Select **College Essay Coach** in the assistant’s skill picker if available. In assistants that support dollar-sign shortcuts, start your request with `$college-essay-coach`. If the skill is unavailable, use the attachment method above.
+
+### More prompts to try
 
 > Read my 150-word supplement alongside my personal statement. Where do they repeat each other? Tell me what to keep, what to cut and what question I still need to answer. Do not rewrite it.
 
