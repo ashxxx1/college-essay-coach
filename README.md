@@ -1,2 +1,47 @@
-# college-essay-coach
-An open-source admissions essay coach with a five-part rubric, 100 source-linked writing examples and a local analysis tool.
+# College Essay Coach
+
+Review an admissions essay, identify what a reader will remember, and decide what to change first. The coach can brainstorm, compare versions, cut to length and draft where the applicable rules allow it.
+
+## Start here
+
+Download [SKILL.md](SKILL.md) and attach it with your prompt, limit and draft in a private chat. For a skill-aware assistant, copy the whole `college-essay-coach` folder into its skills directory. Keep the references and scripts folders beside SKILL.md for local comparisons.
+
+> Read my 150-word supplement alongside my personal statement. Where do they repeat each other? Tell me what to keep, what to cut and what question I still need to answer. Do not rewrite it.
+
+> Compare these drafts for voice, evidence and reflection. Pick the stronger version and explain the tradeoff.
+
+> Help me find three angles in my notes. Check the target school's writing rules first. Where drafting is allowed, write a working draft using only facts I supplied.
+
+The five criteria are prompt fit, evidence, insight, voice and structure. A score is optional. No score predicts admission. Never post private drafts to a public issue or commit.
+
+## What's behind the feedback
+
+- [Reading guide](references/readings.md) connects 18 sources to practical revision decisions. It separates admissions deans, officer discussions, official guidance and independent commentary.
+- [Essay index](references/observations.csv) contains 100 source-linked records, one original editing suggestion per record and 1,300 numeric measurements. It includes personal statements and supplements. There are no full essays in this repository.
+- [Measurement code](scripts/measure.py) runs offline with standard Python 3.9+. It does not send a draft anywhere. The assistant you choose may have its own data policies.
+
+```sh
+python3 scripts/measure.py --check
+python3 scripts/measure.py ~/draft.txt
+```
+
+## How to interpret the sample
+
+| Source | Rows | Basis for inclusion |
+| --- | --- | --- |
+| The Harvard Crimson, sponsored editions | 1–39 | Published as successful Harvard essays. Numbers refer to the readable entries in page order. |
+| Gen and Kelly Tanabe, *50 Successful Ivy League Application Essays* | 40–63 | Only entries with an Ivy university named in the author heading. The locator is the linked chapter number. |
+| PrepMaven | 64–78 | School acceptance lists accompanying individual pieces |
+| Essays That Worked (ETW) | 79–100 | Individual accepted-school labels. The number identifies the essay page. |
+
+One school is recorded per piece. Harvard 45, Princeton 20, Brown 9, Cornell 7, Penn 7, Dartmouth 5, Columbia 4 and Yale 3. Authors can recur. The count is of texts, not independent applicants. The sources report admissions or affiliations. We have no independent admissions records, no unsuccessful sample and no evidence that an essay caused admission. The three independent teaching guides are separate from this count.
+
+The analysis used the available essay bodies, excluding reviews, navigation, promotional text and marked pull quotes. Titles within bodies can remain. Six-word sequence overlap was checked across the sample to screen for duplicates. Page formatting, transcription errors and source changes can affect counts. Original texts are not redistributed. To check a row, follow its URL, isolate the essay, save it as plain text and use the measure function in the script.
+
+Each record has 13 numeric observations excluding its ID. These are a regex token count, question mark count and 11 counts using the exact English word lists in the script. Contractions use the part before the apostrophe. Indicators can overlap and have ambiguous meanings. For instance, “felt” can describe a texture or an emotion. Counts do not measure authenticity or quality. They are not 1,300 independent examples or admissions rules. The script compares per-100-token rates within two groups, up to 300 tokens (7 texts) and longer (93). Use the application portal for official length checks.
+
+## Contributing
+
+For a correction, give the row number or reading and a public source. Submit original coaching notes only. Do not submit student writing, identifying records or proprietary material. Run the check before proposing data changes.
+
+[MIT](LICENSE) covers original project materials. Linked works remain with their respective rights holders. This independent project has no university affiliation.

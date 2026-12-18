@@ -1,0 +1,4 @@
+interface:
+  display_name: "College Essay Coach"
+  short_description: "Review, revise, and draft college admissions essays"
+  default_prompt: "Use $college-essay-coach to review my essay against the prompt, suggest edits, and draft a revision in my voice."
