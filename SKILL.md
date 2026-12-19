@@ -96,6 +96,14 @@ For subject-specific feedback, use [the course index](https://github.com/ashxxx1
 
 For a UK UCAS personal statement, check the current cycle on [UCAS](https://www.ucas.com/applying/applying-to-university/writing-your-personal-statement/the-new-personal-statement-for-2026-entry). From 2026 entry, cover motivation for the subject, preparation through education and preparation beyond education. Count each answer separately (minimum 350 characters) and all three together (maximum 4,000 including spaces). Check that the answers complement each other and cover the applicant's related choices. Older single essays can illustrate reflection but cannot establish current formatting. Follow the relevant authorship rules.
 
+## Finance, economics and business reviews
+
+For business and international application formats, consult references/business.md or [the business guide](https://github.com/ashxxx1/college-essay-coach/blob/main/references/business.md). Verify the current program and exact prompt. For timed or recorded assessments, use original practice scenarios before the assessment and respect independent-work rules.
+
+For entrepreneurship, distinguish personal responsibility from team results. Separate money handled, revenue, fees, net profit and personal earnings. Check denominators, dates and currency. For economics and finance, identify the assumption, the comparison and a plausible competing explanation. For a business case, check who benefits, who pays, implementation and one tradeoff. For a portfolio, distinguish the work product from what the student learned. Use only the checks relevant to the prompt. A personal essay need not include financial metrics.
+
+For a local lookup run `python3 scripts/find_cases.py --subject finance --practice` from the skill folder. Combine --school and --subject for a closer match. Use --split all only for normal coaching outside benchmarks. Never supply a private essay as a search query. When scripts are unavailable, use the CSV files or the source links. Clearly separate original fictional practice from publisher-reported examples.
+
 ## Use the 100-essay reference set
 
 Where allowed, for a substantive review, identify the central writing problem first. Select a relevant technique from the cases below or the editing_lens column of references/observations.csv. Test it against one actual passage. Give one specific edit or question if permitted. Skip this comparison for a simple proofread. Use the applicant's material alone to draft. Never borrow a story, distinctive structure or phrase from another student.

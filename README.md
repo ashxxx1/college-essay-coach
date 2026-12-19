@@ -6,9 +6,13 @@ Review an admissions essay, identify what a reader will remember, and decide wha
 
 ## Find examples by university and subject
 
-[Browse 60 cases at 21 universities](dataset/README.md) · [Source index](dataset/courses.csv) · [48 training pairs](dataset/train.jsonl) · [12 evaluation pairs](dataset/eval.jsonl)
+[Browse 90 cases at 36 universities](dataset/README.md) · [Source index](dataset/courses.csv) · [72 training pairs](dataset/train.jsonl) · [18 evaluation pairs](dataset/eval.jsonl)
 
 The source index links to published essays and distinguishes reported offers from applications and illustrative examples. The model-ready files use original fictional excerpts with critiques. For a subject-specific review, attach the course index and practice table alongside SKILL.md. Four cases overlap with the earlier Ivy index.
+
+[Business application guide](references/business.md) · [Search the dataset locally](dataset/README.md#find-a-relevant-case)
+
+The guide links 22 university-hosted sources across the US, UK, Canada and Singapore. It covers business case submissions, personal profiles and how to check claims about revenue, growth and research. These readings are separate from the US and UK essay index.
 
 ## What a review looks like
 

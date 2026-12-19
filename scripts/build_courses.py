@@ -13,12 +13,12 @@ def read(name):
 
 def build():
     sources, exercises = read("courses.csv"), read("practice.csv")
-    assert len(sources) == len(exercises) == 60
+    assert len(sources) == len(exercises) == 90
     by_id = {r["id"]: r for r in exercises}
-    assert len(by_id) == len({r["id"] for r in sources}) == 60
-    assert len({r["passage"] for r in exercises}) == 60
-    assert len({(r["url"], r["locator"]) for r in sources}) == 60
-    assert len({(r["university"], r["subject"]) for r in sources}) == 60
+    assert len(by_id) == len({r["id"] for r in sources}) == 90
+    assert len({r["passage"] for r in exercises}) == 90
+    assert len({(r["url"], r["locator"]) for r in sources}) == 90
+    assert len({(r["university"], r["subject"]) for r in sources}) == 90
     with (ROOT / "references/observations.csv").open(encoding="utf-8") as f:
         previous = {r["url"]: r["id"] for r in csv.DictReader(f) if "essay-library/" in r["url"]}
     splits = {"train": [], "eval": []}
@@ -37,13 +37,16 @@ def build():
             {"role": "user", "content": prompt},
             {"role": "assistant", "content": ex["feedback"]}]})
     assert not schools["train"] & schools["eval"]
-    assert len(schools["train"] | schools["eval"]) == 21
-    assert [len(splits[k]) for k in ("train","eval")] == [48,12]
+    assert len(schools["train"] | schools["eval"]) == 36
+    assert [len(splits[k]) for k in ("train","eval")] == [72,18]
+    url_groups = {g: {r["url"] for r in sources if r["split"] == g} for g in splits}
+    assert not url_groups["train"] & url_groups["eval"]
+    assert all(r["region"] in {"US", "UK"} for r in sources)
     for group, records in splits.items():
         dest = DATA / (group + ".jsonl")
         dest.write_text("".join(json.dumps(record, ensure_ascii=False) + "\n" for record in records), encoding="utf-8")
         assert [json.loads(line) for line in dest.read_text(encoding="utf-8").splitlines()] == records
-    print("60 cases, 21 universities, 48 train, 12 eval.", dict(Counter(r["evidence"] for r in sources)))
+    print("90 cases, 36 universities, 72 train, 18 eval.", dict(Counter(r["evidence"] for r in sources)))
 
 if __name__ == "__main__":
     build()
