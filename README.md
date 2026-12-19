@@ -4,6 +4,43 @@ Review an admissions essay, identify what a reader will remember, and decide wha
 
 **[Open the standalone skill](https://raw.githubusercontent.com/ashxxx1/college-essay-coach/main/SKILL.md)** · **[Download the full project](https://github.com/ashxxx1/college-essay-coach/archive/refs/heads/main.zip)** · [Committee case studies](references/reader-guide.md)
 
+## Start here
+
+Attach SKILL.md to a chat and say **Use the attached instructions. Show the menu.** If installed in a compatible client, use `$college-essay-coach menu`. A prompt alone in a new chat without access to the file cannot load this project.
+
+[Explore 42 options and a worked draft](references/options.md) · [Structured tasks and 33 source notes](dataset/workflows.json)
+
+- **Discover** — 1 `menu`, 2 `prompt`, 3 `interview`, 4 `stories`, 5 `angles`, 6 `choose`
+- **Write** — 7 `write`, 8 `personal`, 9 `why-school`, 10 `why-major`, 11 `community`, 12 `short`
+- **Craft** — 13 `outline`, 14 `open`, 15 `bridge`, 16 `deepen`, 17 `end`, 18 `voice`
+- **Revise** — 19 `review`, 20 `weaknesses`, 21 `revise`, 22 `reset`, 23 `trim`, 24 `compare`
+- **Check** — 25 `facts`, 26 `focus`, 27 `school-check`, 28 `proof`, 29 `portfolio`, 30 `final`
+- **Formats** — 31 `ucas`, 32 `uc`, 33 `transfer`, 34 `scholarship`, 35 `activities`, 36 `context`
+- **Specialist** — 37 `sop`, 38 `history`, 39 `update`, 40 `roommate`, 41 `policy`, 42 `practice`
+
+Try these with your own materials.
+
+> 3 + 7. Interview me one question at a time, then write a complete practice essay using only my answers. Stay under 250 words.
+
+> 26 + 21 + 30. Keep the opening. Put my choices at the center, remove unnecessary numbers, and check every part of the prompt. Limit 150 words.
+
+> 22. Start over with a different angle. Keep the facts and leave out the framing I rejected.
+
+For live applications, include the school, cycle, exact prompt, limit and your notes. The coach checks the rules and helps within them. The package provides instructions and reference data. It does not train a model or install itself.
+
+### Offline tools
+
+Run from the project folder with Python 3.9+. The helper displays instructions and checks plain text lengths locally. Use the application portal for the final count.
+
+```sh
+python3 scripts/coach.py menu
+python3 scripts/coach.py write
+python3 scripts/coach.py --file draft.txt --words 150
+python3 scripts/coach.py --file activity.txt --chars 150
+python3 scripts/coach.py --ucas one.txt two.txt three.txt
+python3 scripts/coach.py --check
+```
+
 ## Find examples by university and subject
 
 [Browse 90 cases at 36 universities](dataset/README.md) · [Source index](dataset/courses.csv) · [72 training pairs](dataset/train.jsonl) · [18 evaluation pairs](dataset/eval.jsonl)

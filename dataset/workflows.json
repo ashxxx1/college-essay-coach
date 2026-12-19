@@ -1,0 +1,591 @@
+{
+  "sources": [
+    {
+      "id": "0.1",
+      "url": "https://writing.wisc.edu/handbook/processandstructure/generatingideas/",
+      "note": "Wisconsin • Use brief freewriting to recover a specific moment before ranking ideas."
+    },
+    {
+      "id": "0.2",
+      "url": "https://writing.wisc.edu/handbook/professionalwriting/writing-personal-statements-for-academic-programs/",
+      "note": "Wisconsin • Check what the program wants to learn before choosing a structure."
+    },
+    {
+      "id": "1",
+      "url": "https://dept.writing.wisc.edu/wac/using-a-reverse-outline-to-revise/",
+      "note": "Wisconsin • Summarize each existing paragraph in one line and look for missing or repeated steps."
+    },
+    {
+      "id": "2",
+      "url": "https://writingcenter.fas.harvard.edu/transitions",
+      "note": "Harvard • Make the relationship between ideas clear before choosing a linking word."
+    },
+    {
+      "id": "2.2",
+      "url": "https://writingcenter.fas.harvard.edu/conclusions",
+      "note": "Harvard • Ask what the reader now understands and what question remains."
+    },
+    {
+      "id": "3",
+      "url": "https://owl.purdue.edu/owl/general_writing/academic_writing/conciseness/",
+      "note": "Purdue • Prefer a precise verb to a string of vague words."
+    },
+    {
+      "id": "3.2",
+      "url": "https://owl.purdue.edu/owl/general_writing/academic_writing/conciseness/eliminating_words.html",
+      "note": "Purdue • Remove repeated meanings before cutting evidence."
+    },
+    {
+      "id": "5",
+      "url": "https://writingcenter.gmu.edu/writing-resources/different-genres/advice-for-writing-personal-statements",
+      "note": "George Mason • Connect preparation to the particular program and prompt."
+    },
+    {
+      "id": "6.2",
+      "url": "https://admissions.tufts.edu/blogs/inside-admissions/post/trust-yourself/",
+      "note": "Tufts • Protect the writer’s judgment when several readers suggest different changes."
+    },
+    {
+      "id": "7",
+      "url": "https://admissions.yale.edu/essay-topics",
+      "note": "Yale • Check the actual response unit for each short prompt."
+    },
+    {
+      "id": "7.1",
+      "url": "https://admissions.yale.edu/ai-policy",
+      "note": "Yale • Distinguish surface corrections from substantive generated content."
+    },
+    {
+      "id": "10",
+      "url": "https://www.ucas.com/applying/applying-to-university/writing-your-personal-statement/a-guide-to-using-ai-and-chatgpt-with-your-personal-statement",
+      "note": "UCAS • Check authorship guidance before supplying any generated wording."
+    },
+    {
+      "id": "10.2",
+      "url": "https://www.ucas.com/applying/applying-to-university/writing-your-personal-statement/how-to-write-your-personal-statement",
+      "note": "UCAS • Check each response and the shared character budget independently."
+    },
+    {
+      "id": "11",
+      "url": "https://grad.berkeley.edu/admissions/application-process/writing-your-statements/",
+      "note": "Berkeley • Keep academic plans distinct from the lived experiences that shaped preparation."
+    },
+    {
+      "id": "12",
+      "url": "https://admissions.cornell.edu/community/blog/planning-for-your-cornell-transfer-application",
+      "note": "Cornell • For transfer, verify the receiving college’s preparation requirements."
+    },
+    {
+      "id": "12.2",
+      "url": "https://admissions.cornell.edu/policies/receiving-help-with-your-application",
+      "note": "Cornell • Check restrictions on outlines and translation even for a student who wrote the initial draft."
+    },
+    {
+      "id": "14",
+      "url": "https://apply.jhu.edu/es/hopkins-insider/advice-for-crafting-your-supplemental-essay/",
+      "note": "Johns Hopkins • Choose a concrete example that answers the specific supplement."
+    },
+    {
+      "id": "16.1",
+      "url": "https://mitadmissions.org/pages/ea-deferred-faq/",
+      "note": "MIT • Check the deferral update form before recommending additional material."
+    },
+    {
+      "id": "20",
+      "url": "https://admissions.northwestern.edu/apply/advice/ai.html",
+      "note": "Northwestern • Check rules on adapting a response written for another institution."
+    },
+    {
+      "id": "20.1",
+      "url": "https://admissions.northwestern.edu/apply/advice/the-fit-factor.html",
+      "note": "Northwestern • Consider how the applicant would participate as well as what they would gain."
+    },
+    {
+      "id": "20.2",
+      "url": "https://admissions.northwestern.edu/faqs/writing-supplements/",
+      "note": "Northwestern • Check which writing is required and where optional responses could add information."
+    },
+    {
+      "id": "21",
+      "url": "https://admission.princeton.edu/apply/princeton-specific-questions/transfer-essay-questions",
+      "note": "Princeton • Check transfer questions independently of first-year questions."
+    },
+    {
+      "id": "21.2",
+      "url": "https://admission.princeton.edu/apply/graded-written-paper",
+      "note": "Princeton • When a graded paper is requested, help select existing work and preserve teacher feedback."
+    },
+    {
+      "id": "23",
+      "url": "https://admission.stanford.edu/apply/first-year/apply.html",
+      "note": "Stanford • Read a roommate response from the perspective of its intended peer."
+    },
+    {
+      "id": "24",
+      "url": "https://studyabroad.wisc.edu/funding/scholarships/tips-for-writing-scholarship-essays/",
+      "note": "Wisconsin • Match details to a scholarship’s stated priorities."
+    },
+    {
+      "id": "25.1",
+      "url": "https://writing.wisc.edu/handbook/processandstructure/proofreading/",
+      "note": "Wisconsin • Settle large revisions before proofreading for individual errors."
+    },
+    {
+      "id": "26",
+      "url": "https://admissions.umich.edu/explore-visit/blog/tips-and-perspectives-postponed-applicants",
+      "note": "Michigan • Confirm the permitted channel for a postponed applicant’s updates."
+    },
+    {
+      "id": "27",
+      "url": "https://www.commonapp.org/static/a5d59a915bdc2031e62c468ad35e0de9/Resource_FY_Activities_ENG_2025.06.25_0.pdf#page=2",
+      "note": "Common App • Consider responsibilities beyond school clubs and use limited activity space carefully."
+    },
+    {
+      "id": "29",
+      "url": "https://writingcenter.fas.harvard.edu/anatomy-body-paragraph",
+      "note": "Harvard • Check whether evidence actually supports the interpretation in the paragraph."
+    },
+    {
+      "id": "29.2",
+      "url": "https://writingcenter.fas.harvard.edu/what-do-introductions-across-disciplines-have-common",
+      "note": "Harvard • Identify the question the opening makes the reader want to follow."
+    },
+    {
+      "id": "31",
+      "url": "https://admissions.tufts.edu/blogs/inside-admissions/post/how-to-use-the-additional-information-and-community-disruption-questions/",
+      "note": "Tufts • Reserve additional information for context that helps interpret the record."
+    },
+    {
+      "id": "32",
+      "url": "https://admission.universityofcalifornia.edu/how-to-apply/applying-as-a-first-year/personal-insight-questions.html?toWww=1",
+      "note": "University of California • Match insight questions to different examples of the applicant’s actions."
+    },
+    {
+      "id": "33",
+      "url": "https://writingcenter.gmu.edu/writing-resources/different-genres/reflective-essays",
+      "note": "George Mason • Move from describing the event to interpreting its effect."
+    }
+  ],
+  "modes": [
+    {
+      "id": 1,
+      "group": "Discover",
+      "command": "menu",
+      "name": "Show options",
+      "action": "Offer the seven groups and their short commands. If a draft is present, suggest one likely starting point.",
+      "example": "Show me what you can do.",
+      "test": "Do not run a critique yet.",
+      "source": "20.2"
+    },
+    {
+      "id": 2,
+      "group": "Discover",
+      "command": "prompt",
+      "name": "Decode the question",
+      "action": "List required tasks, audience, limit and what the question leaves out. Identify the easiest clause to miss.",
+      "example": "What does “what will others learn from you” require?",
+      "test": "Identify the contribution to peers, beyond the student’s own growth.",
+      "source": "21"
+    },
+    {
+      "id": 3,
+      "group": "Discover",
+      "command": "interview",
+      "name": "Interview me",
+      "action": "Ask one concrete question at a time. Follow the most revealing answer. After three exchanges, summarize usable facts and gaps.",
+      "example": "I have no idea what to write about. Interview me.",
+      "test": "Ask for a recent decision or a moment of surprise, then wait.",
+      "source": "0.1"
+    },
+    {
+      "id": 4,
+      "group": "Discover",
+      "command": "stories",
+      "name": "Build a story bank",
+      "action": "Extract real moments, the applicant’s role, a choice and an unresolved question. Mark missing details instead of completing them.",
+      "example": "Organize my notes about tutoring and caring for my brother.",
+      "test": "Keep family care visible and separate facts from guesses.",
+      "source": "27"
+    },
+    {
+      "id": 5,
+      "group": "Discover",
+      "command": "angles",
+      "name": "Find three angles",
+      "action": "Offer up to three substantially different interpretations of verified material. Explain the evidence and risk of each, then recommend one.",
+      "example": "Give me three ways to approach a failed club election.",
+      "test": "Distinguish motivations or consequences, not just opening lines.",
+      "source": "0.2"
+    },
+    {
+      "id": 6,
+      "group": "Discover",
+      "command": "choose",
+      "name": "Pick a topic",
+      "action": "Compare ideas for prompt fit, first-hand evidence, reflection, novelty within this application and comfort sharing. Choose one and explain why.",
+      "example": "Should I use a competition win or a quiet habit?",
+      "test": "Do not rank by prestige. Say what evidence could change the choice.",
+      "source": "6.2"
+    },
+    {
+      "id": 7,
+      "group": "Write",
+      "command": "write",
+      "name": "Write from notes",
+      "action": "Produce one complete response when permitted. Use only confirmed facts, actions and views. If critical details are missing, ask at most three precise questions together.",
+      "example": "Write a practice essay from these notes in 180 words or fewer.",
+      "test": "Deliver a complete draft within the limit and a count, with no invented scene.",
+      "source": "0.2"
+    },
+    {
+      "id": 8,
+      "group": "Write",
+      "command": "personal",
+      "name": "Personal statement",
+      "action": "Develop a personal thread through a choice, action and reflection. Use a montage only when each moment adds something different.",
+      "example": "Help me write a personal statement about a habit I outgrew.",
+      "test": "Keep attention on the applicant and avoid a generic moral.",
+      "source": "33"
+    },
+    {
+      "id": 9,
+      "group": "Write",
+      "command": "why-school",
+      "name": "Why this university",
+      "action": "Connect one current question to a verified opportunity and an intended use. Include peer learning only when relevant. Remove interchangeable praise.",
+      "example": "Write a school-specific answer without course codes.",
+      "test": "Check access and preserve the no-code constraint. Never assume selection.",
+      "source": "20.1"
+    },
+    {
+      "id": 10,
+      "group": "Write",
+      "command": "why-major",
+      "name": "Why this major",
+      "action": "Connect a first encounter to an investigation and the next question. Use the discipline’s methods where there is evidence.",
+      "example": "How did my weekend job lead to economics?",
+      "test": "Ask about the actual puzzle before supplying a reason for the major.",
+      "source": "0.2"
+    },
+    {
+      "id": 11,
+      "group": "Write",
+      "command": "community",
+      "name": "Community or disagreement",
+      "action": "Describe another perspective fairly, identify what the writer did and show the consequence. Avoid forcing an agreement or conversion.",
+      "example": "We disagreed and still do. Help me explain what I learned.",
+      "test": "Leave the disagreement intact. Ask how the writer’s conduct changed.",
+      "source": "14"
+    },
+    {
+      "id": 12,
+      "group": "Write",
+      "command": "short",
+      "name": "Short answers and lists",
+      "action": "Follow the exact unit and format. Rank real items, preserve natural details and avoid adding a lesson to every answer.",
+      "example": "Choose among my books for a list with no explanations.",
+      "test": "Return only supplied titles in the requested format.",
+      "source": "7"
+    },
+    {
+      "id": 13,
+      "group": "Craft",
+      "command": "outline",
+      "name": "Build a structure",
+      "action": "Where allowed, allocate a word budget by function and tie each part to evidence. Omit sections that have no purpose.",
+      "example": "Outline my fictional 150-word response.",
+      "test": "Budgets must sum to at most 150. Do not draft prose unless asked.",
+      "source": "1"
+    },
+    {
+      "id": 14,
+      "group": "Craft",
+      "command": "open",
+      "name": "Try new openings",
+      "action": "Write up to three distinct entry points using confirmed material. Explain what the reader expects from each.",
+      "example": "Give me a direct opening and an opening built around a choice.",
+      "test": "No invented dialogue, scenery or false suspense.",
+      "source": "29.2"
+    },
+    {
+      "id": 15,
+      "group": "Craft",
+      "command": "bridge",
+      "name": "Repair the logic",
+      "action": "Name the missing connection between two claims. Offer the smallest supported transition or ask for the fact that would make it true.",
+      "example": "My project failed. Therefore I chose engineering. What is missing?",
+      "test": "Ask what the failure exposed before asserting a causal link.",
+      "source": "2"
+    },
+    {
+      "id": 16,
+      "group": "Craft",
+      "command": "deepen",
+      "name": "Develop reflection",
+      "action": "Find a place where the story reports an event but leaves interpretation unclear. Ask what changed, remained uncertain or happened next.",
+      "example": "I organized the food drive and learned leadership. Go deeper.",
+      "test": "Ask for an observable change in how responsibility was shared.",
+      "source": "33"
+    },
+    {
+      "id": 17,
+      "group": "Craft",
+      "command": "end",
+      "name": "Improve the ending",
+      "action": "Offer endings with different purposes, such as returning to an action or acknowledging an unanswered question. Avoid a new unsupported ambition.",
+      "example": "End this without a quote or a grand conclusion.",
+      "test": "Respect both exclusions and close the existing thread.",
+      "source": "2.2"
+    },
+    {
+      "id": 18,
+      "group": "Craft",
+      "command": "voice",
+      "name": "Restore my voice",
+      "action": "Compare the revision with supplied natural writing for rhythm, vocabulary and register. Preserve the writer’s regional English. Without a sample, label uncertain judgments.",
+      "example": "This paragraph sounds like a press release. Use my earlier draft.",
+      "test": "Recover characteristic wording without mimicking published applicants.",
+      "source": "6.2"
+    },
+    {
+      "id": 19,
+      "group": "Revise",
+      "command": "review",
+      "name": "Review and score",
+      "action": "Give one reader impression, the strongest line, five evidence-based scores when assessable and up to three changes ranked by importance.",
+      "example": "Rate it honestly. Do not rewrite.",
+      "test": "Skip a total when the prompt is missing. No unsolicited draft.",
+      "source": "14"
+    },
+    {
+      "id": 20,
+      "group": "Revise",
+      "command": "weaknesses",
+      "name": "Weaknesses only",
+      "action": "List up to three material weaknesses, quote the evidence and state the smallest fix. Stop if none remain. Separate factual risks from preference.",
+      "example": "Only tell me what still needs fixing.",
+      "test": "Do not invent a weakness, restate solved problems or give an unsolicited score.",
+      "source": "29"
+    },
+    {
+      "id": 21,
+      "group": "Revise",
+      "command": "revise",
+      "name": "Apply feedback",
+      "action": "Resolve actionable feedback, preserve locked text and provide a clean new version. Add a short change note only when wanted.",
+      "example": "Fix the first two issues and leave my last line alone.",
+      "test": "Check the exact last line. Leave unrelated feedback unapplied.",
+      "source": "6.2"
+    },
+    {
+      "id": 22,
+      "group": "Revise",
+      "command": "reset",
+      "name": "Start over",
+      "action": "Discard rejected framing, keep facts and constraints, and use a different central question or sequence. Explain the new direction briefly unless asked for draft only.",
+      "example": "I hate this version. Start fresh with fewer statistics.",
+      "test": "Do not paraphrase the same opening or retain an unwanted numbers-first structure.",
+      "source": "0.1"
+    },
+    {
+      "id": 23,
+      "group": "Revise",
+      "command": "trim",
+      "name": "Cut to a limit",
+      "action": "Protect prompt coverage, voice and qualifiers. Remove duplication and empty modifiers before removing the only concrete example. Recount after editing.",
+      "example": "Cut to 100 words. Keep the two sentences I marked.",
+      "test": "If the locked text exceeds the cap, report the conflict before changing it.",
+      "source": "3"
+    },
+    {
+      "id": 24,
+      "group": "Revise",
+      "command": "compare",
+      "name": "Compare versions",
+      "action": "Read both against the same prompt. Name gains and losses, choose the stronger version and say which line to restore from the other if useful.",
+      "example": "Compare drafts A and B without combining them.",
+      "test": "Do not automatically choose the newer or longer version.",
+      "source": "1"
+    },
+    {
+      "id": 25,
+      "group": "Check",
+      "command": "facts",
+      "name": "Check claims",
+      "action": "Separate applicant statements, externally verifiable facts, opinions and proposals. Flag contradictions, unsupported motives and unverified plans. Never search private passages.",
+      "example": "The new draft says I launched a product. My notes say we sketched it.",
+      "test": "Restore the correct stage and keep group attribution.",
+      "source": "20"
+    },
+    {
+      "id": 26,
+      "group": "Check",
+      "command": "focus",
+      "name": "Put me back at the center",
+      "action": "Identify who makes each consequential choice. Retain enough context about the mentor or family member to explain the writer’s own response.",
+      "example": "My essay is mostly about my teacher. Help me refocus.",
+      "test": "Ask what the student did next rather than adding more praise.",
+      "source": "33"
+    },
+    {
+      "id": 27,
+      "group": "Check",
+      "command": "school-check",
+      "name": "Verify opportunities",
+      "action": "Check current names, campus, eligibility, prerequisites, access and availability using official sources. Return claim, status, source and safer wording if allowed.",
+      "example": "Can first-years actually join this lab?",
+      "test": "Mark unverified access as unknown. Do not promise a place.",
+      "source": "20.1"
+    },
+    {
+      "id": 28,
+      "group": "Check",
+      "command": "proof",
+      "name": "Proofread only",
+      "action": "Correct spelling, punctuation and grammar without changing claims, voice, argument or structure. Respect the requested dialect.",
+      "example": "Fix grammar only. Keep British spelling.",
+      "test": "Preserve favourite and organise. No rewritten opening or critique.",
+      "source": "25.1"
+    },
+    {
+      "id": 29,
+      "group": "Check",
+      "command": "portfolio",
+      "name": "Review the full application",
+      "action": "Map prompts to stories, evidence and reader takeaways. Flag repeated conclusions or conflicting details and decide which answer should own each theme.",
+      "example": "Compare my main essay with my supplements for repetition.",
+      "test": "Keep a repeated subject when the second treatment genuinely adds insight.",
+      "source": "20.2"
+    },
+    {
+      "id": 30,
+      "group": "Check",
+      "command": "final",
+      "name": "Final check",
+      "action": "Verify all clauses, limits, names, facts, authorship rules, placeholders and locked lines. Report only blockers and a count unless more is requested.",
+      "example": "Is this ready? Do not rewrite it.",
+      "test": "Separate verified checks from unresolved items. Never submit an application.",
+      "source": "7.1"
+    },
+    {
+      "id": 31,
+      "group": "Formats",
+      "command": "ucas",
+      "name": "UK personal statement",
+      "action": "Map the student’s material across the three current UCAS questions. Check individual minimums and combined character limit. Keep the shared statement relevant to every choice.",
+      "example": "Do my three answers fit UCAS?",
+      "test": "Report per-answer and total characters including spaces. Flag any short answer separately.",
+      "source": "10.2"
+    },
+    {
+      "id": 32,
+      "group": "Formats",
+      "command": "uc",
+      "name": "UC insight questions",
+      "action": "Verify first-year or transfer requirements, match questions to distinct examples and prefer direct evidence over forced literary devices.",
+      "example": "Help me select my UC questions.",
+      "test": "Check applicant route before recommending a set.",
+      "source": "32"
+    },
+    {
+      "id": 33,
+      "group": "Formats",
+      "command": "transfer",
+      "name": "Transfer application",
+      "action": "Connect preparation, what was learned, the next academic need and why the destination addresses it. Answer gaps honestly where asked.",
+      "example": "Explain why transferring would make academic sense.",
+      "test": "Do not erase prior enrollment or disparage the earlier school.",
+      "source": "21"
+    },
+    {
+      "id": 34,
+      "group": "Formats",
+      "command": "scholarship",
+      "name": "Scholarship essay",
+      "action": "Map each published criterion to a verified example. Distinguish merit, need, contribution and the effect of funding. Never infer finances.",
+      "example": "Help me adapt my experiences to a service scholarship.",
+      "test": "Use the stated selection criteria and never invent hardship.",
+      "source": "24"
+    },
+    {
+      "id": 35,
+      "group": "Formats",
+      "command": "activities",
+      "name": "Activity descriptions",
+      "action": "Fit role, action and outcome into the actual character cap. Avoid repeating separate fields. Check hours, dates and ownership against the supplied record.",
+      "example": "Compress my club work to 150 characters.",
+      "test": "Count spaces and preserve the difference between led and assisted.",
+      "source": "27"
+    },
+    {
+      "id": 36,
+      "group": "Formats",
+      "command": "context",
+      "name": "Additional information",
+      "action": "Give relevant dates, constraint, effect and current status. Use only details the student chooses to share. Avoid a second personal statement.",
+      "example": "Explain a term of disrupted study without naming a diagnosis.",
+      "test": "Respect privacy and avoid a speculative recovery story.",
+      "source": "31"
+    },
+    {
+      "id": 37,
+      "group": "Specialist",
+      "command": "sop",
+      "name": "Statement of purpose",
+      "action": "Connect preparation, a specific question, relevant methods, program fit and future direction. Distinguish intellectual contribution from participation.",
+      "example": "Help with my graduate SOP and keep personal history separate.",
+      "test": "Verify the department prompt and avoid assuming faculty supervision.",
+      "source": "11"
+    },
+    {
+      "id": 38,
+      "group": "Specialist",
+      "command": "history",
+      "name": "Personal history statement",
+      "action": "Describe how lived experience shaped readiness or contributions. Check against the SOP for redundancy. Share sensitive history only if volunteered.",
+      "example": "My SOP is done. What should go in my personal history essay?",
+      "test": "Complement the research statement without manufacturing adversity.",
+      "source": "11"
+    },
+    {
+      "id": 39,
+      "group": "Specialist",
+      "command": "update",
+      "name": "Continued interest or update",
+      "action": "Verify whether the school accepts updates and the permitted channel. Use genuinely new information. Never send or promise enrollment without authorization.",
+      "example": "Should I write a deferral letter?",
+      "test": "Check for a required form or a no-update rule before writing.",
+      "source": "16.1"
+    },
+    {
+      "id": 40,
+      "group": "Specialist",
+      "command": "roommate",
+      "name": "Roommate note",
+      "action": "Address a peer directly. Choose details that show what sharing space with the writer would feel like.",
+      "example": "Write a fictional roommate note using my supplied habits.",
+      "test": "Avoid turning ordinary habits into a resume.",
+      "source": "23"
+    },
+    {
+      "id": 41,
+      "group": "Specialist",
+      "command": "policy",
+      "name": "Check permitted AI help",
+      "action": "Consult the current official rules for the program and platform. Distinguish brainstorming, outlining, drafting, editing, proofreading and translation. Show what remains available.",
+      "example": "Can AI adapt my response for another university?",
+      "test": "Never assume permission to repurpose text across institutions.",
+      "source": "20"
+    },
+    {
+      "id": 42,
+      "group": "Specialist",
+      "command": "practice",
+      "name": "Fictional worked example",
+      "action": "Teach a technique with an original clearly fictional response, followed by commentary. Keep it distinct from any live application and do not reproduce real student wording.",
+      "example": "Show me how a weak paragraph can be improved using invented practice facts.",
+      "test": "Label it fictional and explain which edit matters most.",
+      "source": "3.2"
+    }
+  ]
+}
