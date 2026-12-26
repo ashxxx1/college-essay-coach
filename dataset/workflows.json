@@ -164,6 +164,11 @@
       "id": "33",
       "url": "https://writingcenter.gmu.edu/writing-resources/different-genres/reflective-essays",
       "note": "George Mason • Move from describing the event to interpreting its effect."
+    },
+    {
+      "id": "34",
+      "url": "https://www.instagram.com/reel/DfI49B9ArMV/",
+      "note": "Tiny Paper Guy • Inspiration for the six-reader adversarial board; the coach implements original editorial lenses, not an official admissions process."
     }
   ],
   "modes": [
@@ -352,7 +357,7 @@
       "group": "Revise",
       "command": "review",
       "name": "Review and score",
-      "action": "Give one reader impression, the strongest line, five evidence-based scores when assessable and up to three changes ranked by importance.",
+      "action": "Run the six-reader admissions board; give one reader impression, the strongest line, five evidence-based scores when assessable and up to three top changes ranked by importance.",
       "example": "Rate it honestly. Do not rewrite.",
       "test": "Skip a total when the prompt is missing. No unsolicited draft.",
       "source": "14"
@@ -462,7 +467,7 @@
       "group": "Check",
       "command": "final",
       "name": "Final check",
-      "action": "Verify all clauses, limits, names, facts, authorship rules, placeholders and locked lines. Report only blockers and a count unless more is requested.",
+      "action": "Verify all clauses, limits, names, facts, authorship rules, placeholders and locked lines. Rerun the board and report blockers, optional improvements and a count, subject to scope and policy.",
       "example": "Is this ready? Do not rewrite it.",
       "test": "Separate verified checks from unresolved items. Never submit an application.",
       "source": "7.1"
@@ -586,6 +591,16 @@
       "example": "Show me how a weak paragraph can be improved using invented practice facts.",
       "test": "Label it fictional and explain which edit matters most.",
       "source": "3.2"
+    },
+    {
+      "id": 43,
+      "group": "Specialist",
+      "command": "board",
+      "name": "Six-reader admissions board",
+      "action": "Apply the six editorial lenses defined in SKILL.md. Give evidence-based statuses, a prioritized repair list, and revision tracking; honor authorship restrictions.",
+      "example": "Run the board on my essay. Do not rewrite it. Recheck the next revision against the same six lenses.",
+      "test": "Return six justified statuses, exact evidence and actionable repairs. Do not invent issues or predict admissions odds. On revision distinguish resolved and new issues.",
+      "source": "34"
     }
   ]
 }
