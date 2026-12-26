@@ -106,7 +106,7 @@ This paragraph sounds like a press release. Use my earlier draft.
 
 **19 · Review and score** (`review`)  
 Rate it honestly. Do not rewrite.  
-[Check](https://apply.jhu.edu/es/hopkins-insider/advice-for-crafting-your-supplemental-essay/) — Skip a total when the prompt is missing. No unsolicited draft.
+[Check](https://apply.jhu.edu/es/hopkins-insider/advice-for-crafting-your-supplemental-essay/) — Run the six-reader board. Skip a total when the prompt is missing. No unsolicited draft.
 
 **20 · Weaknesses only** (`weaknesses`)  
 Only tell me what still needs fixing.  
@@ -152,7 +152,7 @@ Compare my main essay with my supplements for repetition.
 
 **30 · Final check** (`final`)  
 Is this ready? Do not rewrite it.  
-[Check](https://admissions.yale.edu/ai-policy) — Separate verified checks from unresolved items. Never submit an application.
+[Check](https://admissions.yale.edu/ai-policy) — Rerun the board, separate verified checks from unresolved items and give the count. Never submit an application.
 
 ### Formats
 
@@ -206,6 +206,10 @@ Can AI adapt my response for another university?
 Show me how a weak paragraph can be improved using invented practice facts.  
 [Check](https://owl.purdue.edu/owl/general_writing/academic_writing/conciseness/eliminating_words.html) — Label it fictional and explain which edit matters most.
 
+**43 · Six-reader admissions board** (`board`)  
+Run the admissions board on this draft, then rerun it when I share a revision.  
+[Inspiration](https://www.instagram.com/reel/DfI49B9ArMV/) — Review through six distinct editorial lenses; quote exact weak passages, give supported statuses and a prioritized repair list. Keep strong lines and never invent problems, facts or admission odds. Track resolved and newly introduced issues on revision. Respect applicable authorship rules.
+
 ## Research notes
 
 Check live rules for the applicant’s cycle. The numbers in the data file are local reference IDs. The checks above are manual scenarios, separate from the training and evaluation pairs.
@@ -243,3 +247,4 @@ Check live rules for the applicant’s cycle. The numbers in the data file are l
 - [Tufts](https://admissions.tufts.edu/blogs/inside-admissions/post/how-to-use-the-additional-information-and-community-disruption-questions/) — Reserve additional information for context that helps interpret the record.
 - [University of California](https://admission.universityofcalifornia.edu/how-to-apply/applying-as-a-first-year/personal-insight-questions.html?toWww=1) — Match insight questions to different examples of the applicant’s actions.
 - [George Mason](https://writingcenter.gmu.edu/writing-resources/different-genres/reflective-essays) — Move from describing the event to interpreting its effect.
+- [Tiny Paper Guy](https://www.instagram.com/reel/DfI49B9ArMV/) — Inspiration for the six-reader board; the coach adapts it as an editorial simulation, not an official admissions process.
