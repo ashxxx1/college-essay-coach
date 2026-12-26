@@ -1,14 +1,31 @@
 # College Essay Coach
 
-Review an admissions essay, identify what a reader will remember, and decide what to change first. The coach can brainstorm, compare versions, cut to length and draft where the applicable rules allow it.
+A college admissions essay coach with a **six-reader admissions board** built into every substantive essay review. Find what makes an essay memorable, stress-test its weak lines, and get concrete, prioritized changes without losing the applicant's voice. The coach also interviews, brainstorms, compares versions, trims and helps draft where the applicable rules permit.
 
 **[Open the standalone skill](https://raw.githubusercontent.com/ashxxx1/college-essay-coach/main/SKILL.md)** · **[Download the full project](https://github.com/ashxxx1/college-essay-coach/archive/refs/heads/main.zip)** · [Committee case studies](references/reader-guide.md)
+
+## The six-reader admissions board
+
+Supply a complete essay or revised draft and the coach automatically runs six distinct editorial perspectives. You can also explicitly request `$college-essay-coach board` or select **43**.
+
+| Reader | What it challenges |
+| --- | --- |
+| 1. Exhausted admissions reader | Is the opening worth continuing? Does its promise pay off? |
+| 2. Cliché hunter | Which lines could appear unchanged in thousands of essays? |
+| 3. Professor in your intended field | Does the essay show genuine curiosity, reasoning and intellectual depth where relevant? |
+| 4. Scholarship and evidence reviewer | Are claims, personal agency, achievements and impact supported? |
+| 5. Bored peer | Where does attention drift? Is the writing natural, engaging and memorable? |
+| 6. Dean / synthesis reader | Do the earlier objections, prompt fit, evidence and overall narrative point to a revision or readiness? |
+
+**What you receive:** six evidence-based simulated review statuses (Keep reading, Revise, or Not applicable where justified), a strongest line to preserve, a prioritized repair list quoting weak passages, concrete revision guidance, and a final readiness assessment. On each revision, the board runs again and tracks resolved, partial or still-open objections, plus new regressions. It does not invent reasons to criticize a strong essay.
+
+Reviewers are simulated editorial lenses, not genuine admissions officials, and their judgments are not admissions predictions. The board respects institution-specific authorship rules and requests such as proofreading-only. It never invents experiences, achievements or evidence. Inspired by [Tiny Paper Guy’s admissions-board reel](https://www.instagram.com/reel/DfI49B9ArMV/).
 
 ## Start here
 
 Attach SKILL.md to a chat and say **Use the attached instructions. Show the menu.** If installed in a compatible client, use `$college-essay-coach menu`. A prompt alone in a new chat without access to the file cannot load this project.
 
-[Explore 42 options and a worked draft](references/options.md) · [Structured tasks and 33 source notes](dataset/workflows.json)
+[Explore 43 options and a worked draft](references/options.md) · [Structured tasks and 34 source notes](dataset/workflows.json)
 
 - **Discover** — 1 `menu`, 2 `prompt`, 3 `interview`, 4 `stories`, 5 `angles`, 6 `choose`
 - **Write** — 7 `write`, 8 `personal`, 9 `why-school`, 10 `why-major`, 11 `community`, 12 `short`
@@ -16,9 +33,11 @@ Attach SKILL.md to a chat and say **Use the attached instructions. Show the menu
 - **Revise** — 19 `review`, 20 `weaknesses`, 21 `revise`, 22 `reset`, 23 `trim`, 24 `compare`
 - **Check** — 25 `facts`, 26 `focus`, 27 `school-check`, 28 `proof`, 29 `portfolio`, 30 `final`
 - **Formats** — 31 `ucas`, 32 `uc`, 33 `transfer`, 34 `scholarship`, 35 `activities`, 36 `context`
-- **Specialist** — 37 `sop`, 38 `history`, 39 `update`, 40 `roommate`, 41 `policy`, 42 `practice`
+- **Specialist** — 37 `sop`, 38 `history`, 39 `update`, 40 `roommate`, 41 `policy`, 42 `practice`, 43 `board`
 
 Try these with your own materials.
+
+> 43. Run the full board on my essay. Quote the weak lines, tell me why they fail, and give me a ranked repair list. Do not rewrite the entire essay.
 
 > 3 + 7. Interview me one question at a time, then write a complete practice essay using only my answers. Stay under 250 words.
 
@@ -35,6 +54,7 @@ Run from the project folder with Python 3.9+. The helper displays instructions a
 ```sh
 python3 scripts/coach.py menu
 python3 scripts/coach.py write
+python3 scripts/coach.py board  # displays the board instructions
 python3 scripts/coach.py --file draft.txt --words 150
 python3 scripts/coach.py --file activity.txt --chars 150
 python3 scripts/coach.py --ucas one.txt two.txt three.txt
@@ -55,11 +75,18 @@ The guide links 22 university-hosted sources across the US, UK, Canada and Singa
 
 > **Sample draft** — “We opened the library on Saturdays. I changed the sign-up sheet so volunteers could choose shorter shifts. Our attendance doubled.”
 
-**Reader note.** The writer redesigned a volunteer schedule. The passage leaves open whose attendance doubled and why.
+| Reviewer | Illustrative result |
+| --- | --- |
+| Exhausted reader | Keep reading — the direct opening sets up a concrete activity. |
+| Cliché hunter | Keep reading — the shorter-shift detail is specific rather than interchangeable. |
+| Professor | Not applicable — no intended field or academic prompt was supplied. |
+| Scholarship / evidence | Revise — “Our attendance doubled” does not establish whose attendance or why. |
+| Bored peer | Keep reading — the actual change to the sign-up sheet is easy to picture. |
+| Dean / synthesis | Revise — clarify the key result without inventing causality; prompt fit is unknown. |
 
-**Keep** the sentence about shorter shifts. It identifies the applicant’s contribution.
+**Keep:** the sentence about shorter shifts. It shows the applicant’s contribution.
 
-**Clarify** whether the figure describes volunteers or visitors, the period measured and whether the change can be linked to the new schedule. If the relationship is uncertain, report the two observations separately.
+**Repair:** clarify whether the figure describes volunteers or visitors, the period measured and whether the change can be linked to the new schedule. If the relationship is uncertain, report the observations separately. A revised version should be re-reviewed against this same set of objections.
 
 This example is fictional. See [review scenarios](references/review-tests.md) for ways to check the coach.
 
@@ -82,10 +109,13 @@ Limit: [number of words or characters]
 Task: [review, revise, compare drafts, brainstorm, or draft from notes]
 Draft or verified personal notes: [paste here or attach]
 
-Check the applicable authorship rules before helping. Tell me what a reader
-would remember about me and which parts of the prompt I missed. Support
-your assessment with specific passages. When appropriate, score the five
-criteria out of 10 total and give the three most useful changes in order.
+Check the applicable authorship rules before helping. Run the six-reader
+admissions board on my draft, with individual simulated review statuses.
+Quote weak lines, explain the issues and prioritize concrete repairs. Tell me
+what to keep and what the reader would remember. Check the exact prompt and
+word or character limit. When I submit a revision, rerun all six lenses and
+track resolved, remaining and new issues. Give an optional editorial score
+only when useful; never estimate admission odds from an essay.
 Preserve my voice. Ask about missing facts instead of inventing them.
 Only rewrite if I request it and the rules permit it. Check the final length.
 ```
@@ -102,7 +132,7 @@ If your assistant supports local skills, put the unzipped folder in its document
 
 > Help me find three angles in my notes. Check the target school's writing rules first. Where drafting is allowed, write a working draft using only facts I supplied.
 
-The five criteria are prompt fit, evidence, insight, voice and structure. A score is optional. No score predicts admission. Never post private drafts to a public issue or commit.
+The board complements the five editorial scoring criteria: prompt fit, evidence, insight, voice and structure. A score is optional. No score predicts admission. Never post private drafts to a public issue or commit.
 
 ## What's behind the feedback
 
