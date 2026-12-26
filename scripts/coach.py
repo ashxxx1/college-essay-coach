@@ -31,8 +31,8 @@ def ucas(parts):
 
 
 def check():
-    assert [r["id"] for r in modes] == list(range(1, 43))
-    assert len(sources) == len({r["url"] for r in sources.values()}) == 33
+    assert [r["id"] for r in modes] == list(range(1, 44))
+    assert len(sources) == len({r["url"] for r in sources.values()}) == 34
     assert len({r["group"] for r in modes}) == 7
     for r in modes:
         assert lookup(str(r["id"])) == lookup(r["command"]) == r
@@ -44,7 +44,7 @@ def check():
     assert not ucas(["a"*350, "b"*350, "c"*3300])
     assert len(ucas(["a"*349, "b"*350, "c"*3300])) == 1
     assert len(ucas(["a"*350, "b"*350, "c"*3301])) == 1
-    print("42 task lookups, 33 source records and length checks passed")
+    print("43 task lookups, 34 source records and length checks passed")
 
 
 def main():
