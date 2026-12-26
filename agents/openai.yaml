@@ -1,4 +1,4 @@
 interface:
   display_name: "College Essay Coach"
-  short_description: "Review, revise, and draft college admissions essays"
-  default_prompt: "Use $college-essay-coach and show the menu of writing, editing and review options."
+  short_description: "Six-reader essay review, revision, and permitted drafting"
+  default_prompt: "Use $college-essay-coach and run the six-reader admissions board on my essay, then prioritize specific repairs."
