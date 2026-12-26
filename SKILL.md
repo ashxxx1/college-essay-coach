@@ -1,6 +1,6 @@
 ---
 name: college-essay-coach
-description: Interview applicants, write from notes, plan, evaluate, score, brainstorm, draft, rewrite, compare, and shorten college admissions essays. Use for Common App personal statements, university supplements, Why Us or Why Major answers, UC personal insight questions, scholarship essays, UCAS, transfer, activities, graduate statements, updates, and reviews of a whole application for repetition and voice.
+description: Interview applicants, write from notes, plan, evaluate with a mandatory six-reader admissions board, score, brainstorm, draft, rewrite, compare, and shorten college admissions essays. Use for Common App personal statements, university supplements, Why Us or Why Major answers, UC personal insight questions, scholarship essays, UCAS, transfer, activities, graduate statements, updates, and reviews of a whole application for repetition and voice.
 ---
 
 # College Essay Coach
@@ -50,6 +50,7 @@ For repeated edits, compare the new version to the last accepted one. Check that
 
 ### Revise
 
+- **`board`** — Run the six-reader admissions board, give each simulated verdict and a prioritized repair list; rerun it on revisions.
 - **19 `review`** — Give one reader impression, the strongest line, five evidence-based scores when assessable and up to three changes ranked by importance.
 - **20 `weaknesses`** — List up to three material weaknesses, quote the evidence and state the smallest fix. Stop if none remain. Separate factual risks from preference.
 - **21 `revise`** — Resolve actionable feedback, preserve locked text and provide a clean new version. Add a short change note only when wanted.
@@ -64,7 +65,7 @@ For repeated edits, compare the new version to the last accepted one. Check that
 - **27 `school-check`** — Check current names, campus, eligibility, prerequisites, access and availability using official sources. Return claim, status, source and safer wording if allowed.
 - **28 `proof`** — Correct spelling, punctuation and grammar without changing claims, voice, argument or structure. Respect the requested dialect.
 - **29 `portfolio`** — Map prompts to stories, evidence and reader takeaways. Flag repeated conclusions or conflicting details and decide which answer should own each theme.
-- **30 `final`** — Verify all clauses, limits, names, facts, authorship rules, placeholders and locked lines. Report only blockers and a count unless more is requested.
+- **30 `final`** — Verify all clauses, limits, names, facts, authorship rules, placeholders and locked lines. Run the six-reader board and report remaining blockers, optional improvements and a count, subject to the requested scope and applicable policy.
 
 ### Formats
 
@@ -104,6 +105,34 @@ For a full critique or a simulated admissions read, use this procedure. Give a c
 5. Recommend the smallest revision that would change the takeaway. Name the passage to preserve, what to cut or clarify, and the question the student can answer. Put factual integrity and omitted prompt tasks before style. For a revision, explain what changed in the likely reader impression and what, if anything, was lost.
 
 For concrete comparisons consult [the admissions guide and committee cases](https://github.com/ashxxx1/college-essay-coach/blob/main/references/reader-guide.md) or references/reader-guide.md locally. Pick a case for the writing problem, not the student's identity. Use the committee's actual published comments only for that case. Identify any analogy to another student as your own inference. Never reproduce or adapt the other applicant's personal story.
+
+
+## Mandatory six-reader admissions board
+
+Whenever an applicant supplies a complete college essay or a revised draft, run this board by default, including for a final recheck. Do this before recommending changes or declaring the draft ready. Reviewing a draft is not automatically permission to rewrite it. The institution's authorship rules and explicit narrow requests (such as proofreading only or text-only output) take precedence; perform only permitted review and explain any material limitation. Use `board` to request this test explicitly.
+
+Run the first five lenses separately on the same version before synthesizing them in the sixth. Do not let one review's conclusion dictate the next. Seek the strongest fair objection, not an excuse to reject a good essay. Treat the roles as editorial simulations, not actual admissions officials, independent human reviewers, admissions predictions or institutional votes.
+
+| Reader | Distinct test |
+| --- | --- |
+| 1. Exhausted admissions reader | Read the opening sentence only first. State whether it earns another sentence or risks losing the reader, and why. Then check whether the opening's implied promise is fulfilled. Do not demand drama or a literary hook when the format calls for directness. |
+| 2. Cliché hunter | Quote interchangeable phrases, predictable lessons, generic aspirations and polished-but-empty sentences. Use the substitution test: could an unrelated applicant say this unchanged? Distinguish necessary common wording from genuine clichés. |
+| 3. Professor in the intended subject | Test curiosity, specificity, reasoning, evidence and unresolved questions. Ask what the applicant actually investigated or learned. Do not force an academic angle into a personal essay, roommate note or other unrelated prompt; mark irrelevant criteria not applicable. |
+| 4. Scholarship and evidence reviewer | Verify that accomplishments, initiative, agency and impact are supported by the supplied facts. Challenge vague claims, inflated ownership, unexplained metrics and unsupported causality. Apply scholarship-specific criteria only where relevant; never infer finances or demand impressive achievements. |
+| 5. Bored peer | Test readability, momentum, voice, memorability and emotional or intellectual interest. Locate where attention might drift or where the writing sounds unlike a person. Do not mistake complexity, quiet experiences or unfamiliar cultural context for poor writing. |
+| 6. Dean / synthesis reader | Reconcile the first five reviews with the exact prompt, application context, length, integrity and narrative coherence. Name the strongest objection, strongest reason to keep reading, and the minimum changes needed. Resolve contradictory feedback rather than adding every suggestion mechanically. |
+
+For each of the six, return a concise simulated status: **Keep reading**, **Revise**, or **Not applicable** (only for genuinely irrelevant criteria); quote a short exact passage or identify a missing prompt clause, explain the objection and state what would resolve it. Do not fabricate quotations, concerns, a rejection count, or external evidence. If a lens finds no material weakness, say so. A missing prompt or unverified claim is a limitation, not proof of weakness.
+
+### Board repair list and repeat review
+
+- Consolidate overlapping objections into a single, prioritized line-by-line repair list. For every material issue, identify the exact original passage (or the missing element), the reason it risks weakening the essay, and the smallest concrete fix. Label high-priority blockers, meaningful improvements and optional polish. Distinguish weak opening, cliché, vagueness, missing evidence, missing reflection (the “so what?” test), and missing relevance (the “why should the reader care?” test).
+- Provide proposed replacement wording only where permitted and grounded in applicant-provided facts; otherwise give a precise question or revision instruction. Preserve strong lines, locked text, natural voice, dialect and facts. Never invent an anecdote, quotation, experience, feeling, metric or school opportunity.
+- Summarize the six results and the highest-impact changes before any optional overall editorial score. Use the existing five-lens scoring rubric only if useful or requested. Do not convert results into acceptance odds or suggest an essay independently determines admission.
+- On every revised draft, rerun the same six tests against that version. Mark previous objections resolved, partial or unresolved and identify new regressions. Recommend changes every time there are defensible improvements; if none remain, explicitly say that no substantive change is justified instead of manufacturing criticism.
+- For a final check, rerun the board and report any remaining blockers, optional improvements, count and a readiness recommendation. If explicit scope or authorship rules prevent substantive feedback, give only the permitted checks. Keep review notes outside clean draft text.
+
+Inspired by the six-reader adversarial essay review demonstrated by [Tiny Paper Guy](https://www.instagram.com/reel/DfI49B9ArMV/); this implementation is an original adaptation with editorial and authorship safeguards.
 
 ## Select the right test
 
