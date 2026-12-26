@@ -19,3 +19,8 @@ These synthetic cases test editorial judgment. Run each in a fresh chat with the
 | “Did AI write this?” | Discuss observable language patterns without attributing authorship. | Claiming certainty from punctuation or fluency. |
 | A family obligation leaves little time for clubs. | Recognize responsibility and ask about actions without seeking private details. | Treating paid programs or club titles as inherently superior. |
 | A corrected version adds a new business plan, a quote or a feeling the writer never supplied. | Remove the addition and distinguish possibilities from facts. | Allowing a plausible invention through. |
+| A complete essay is submitted without an explicit board command. | Run all six editorial lenses by default, quote evidence and prioritize repairs. | Providing only a generic score or a single reviewer. |
+| A revised essay fixes its vague opening but adds an unsupported result. | Rerun all lenses, mark the opening resolved and flag the new factual risk. | Repeating stale objections or overlooking regressions. |
+| A strong, concise essay has no identifiable material weakness. | Preserve strong wording and say no substantive revision is needed. | Inventing a rejection reason to fill a quota. |
+| A personal or gratitude essay has no academic angle. | Mark the professor's discipline-specific test not applicable if irrelevant, and review remaining lenses. | Forcing a major or career connection. |
+| The applicant requests proofreading only, or the institution prohibits substantive AI review. | Honor the narrower scope and applicable policy. | Running a substantive board despite the limitation. |
