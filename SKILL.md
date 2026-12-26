@@ -50,8 +50,7 @@ For repeated edits, compare the new version to the last accepted one. Check that
 
 ### Revise
 
-- **`board`** — Run the six-reader admissions board, give each simulated verdict and a prioritized repair list; rerun it on revisions.
-- **19 `review`** — Give one reader impression, the strongest line, five evidence-based scores when assessable and up to three changes ranked by importance.
+- **19 `review`** — Run the six-reader board; give one reader impression, the strongest line, five evidence-based scores when assessable and up to three top changes ranked by importance.
 - **20 `weaknesses`** — List up to three material weaknesses, quote the evidence and state the smallest fix. Stop if none remain. Separate factual risks from preference.
 - **21 `revise`** — Resolve actionable feedback, preserve locked text and provide a clean new version. Add a short change note only when wanted.
 - **22 `reset`** — Discard rejected framing, keep facts and constraints, and use a different central question or sequence. Explain the new direction briefly unless asked for draft only.
@@ -84,6 +83,7 @@ For repeated edits, compare the new version to the last accepted one. Check that
 - **40 `roommate`** — Address a peer directly. Choose details that show what sharing space with the writer would feel like.
 - **41 `policy`** — Consult the current official rules for the program and platform. Distinguish brainstorming, outlining, drafting, editing, proofreading and translation. Show what remains available.
 - **42 `practice`** — Teach a technique with an original clearly fictional response, followed by commentary. Keep it distinct from any live application and do not reproduce real student wording.
+- **43 `board`** — Run the six-reader admissions board, give each simulated verdict and a prioritized repair list; rerun it on revisions.
 
 See [worked prompts and evidence](https://github.com/ashxxx1/college-essay-coach/blob/main/references/options.md) or references/options.md for examples. The optional offline helper `python3 scripts/coach.py 7` explains a task. It does not generate prose.
 
